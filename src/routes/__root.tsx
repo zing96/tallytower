@@ -121,13 +121,78 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+const NAV = [
+  { label: "Platform", href: "/#platform" },
+  { label: "Forecasts", href: "/#forecasts" },
+  { label: "Roles", href: "/#roles" },
+  { label: "Copilot", href: "/#copilot" },
+  { label: "FAQ", href: "/#faq" },
+];
+
+function SiteHeader() {
+  return (
+    <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur">
+      <div className="container-page flex h-16 items-center justify-between gap-6">
+        <Link to="/" className="flex items-center gap-2">
+          <span aria-hidden="true" className="inline-block size-2.5 rounded-sm bg-brand-500" />
+          <span className="font-display text-body-lg font-bold tracking-tight text-foreground">
+            Tallytower
+          </span>
+        </Link>
+        <nav className="hidden items-center gap-6 md:flex">
+          {NAV.map((item) => (
+            <a
+              key={item.href}
+              href={item.href}
+              className="font-mono text-caption uppercase tracking-[0.08em] text-muted-foreground transition-colors hover:text-brand-600"
+            >
+              {item.label}
+            </a>
+          ))}
+        </nav>
+        <a
+          href="mailto:tallytower@polsia.app?subject=Tallytower%20access%20request"
+          className="inline-flex h-9 items-center rounded-md bg-primary px-4 font-display text-caption font-semibold text-primary-foreground transition-colors hover:bg-brand-500"
+        >
+          Request access
+        </a>
+      </div>
+    </header>
+  );
+}
+
+function SiteFooter() {
+  return (
+    <footer className="border-t border-border bg-background">
+      <div className="container-page flex flex-wrap items-center justify-between gap-4 py-8">
+        <p className="font-mono text-caption text-muted-foreground">
+          © {new Date().getFullYear()} Tallytower · Owner-first hotel intelligence
+        </p>
+        <a
+          href="mailto:tallytower@polsia.app"
+          className="font-mono text-caption text-brand-600 hover:underline"
+        >
+          tallytower@polsia.app
+        </a>
+      </div>
+    </footer>
+  );
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
   return (
     <QueryClientProvider client={queryClient}>
-      {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
+      <div className="flex min-h-screen flex-col">
+        <SiteHeader />
+        <div className="flex-1">
+          {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+          <Outlet />
+        </div>
+        <SiteFooter />
+      </div>
     </QueryClientProvider>
+
   );
 }
