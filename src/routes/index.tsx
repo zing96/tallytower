@@ -10,15 +10,16 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
-const TITLE = "Tallytower — The control room for hotel ownership";
+const TITLE = "Tallytower (exploratory concept, not a real product)";
 const DESCRIPTION =
-  "Tallytower turns hotel financials into owner cash flow. Benchmark every property, forecast twelve months of cash, and act on every anomaly.";
+  "An exploratory design concept for hotel owner analytics. Not a real product or business. All data is fictional.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: TITLE },
       { name: "description", content: DESCRIPTION },
+      { name: "robots", content: "noindex, nofollow" },
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
       { property: "og:type", content: "website" },
@@ -28,7 +29,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const CONTACT = "https://gavinz.work/#contact";
+const BACK = "https://gavinz.work/#work";
 
 function Sparkline({ points, className }: { points: readonly number[]; className?: string }) {
   const w = 120;
@@ -147,7 +148,7 @@ function Index() {
           <div className="flex flex-col gap-7">
             <div className="flex items-center gap-3">
               <span className="inline-block size-2 animate-pulse rounded-full bg-brand-500" />
-              <p className="text-eyebrow">Owner-first hotel intelligence</p>
+              <p className="text-eyebrow">Exploratory concept · Not a real product</p>
             </div>
             <h1 className="text-balance font-display text-display font-bold tracking-tight text-foreground">
               The control room for hotel ownership.
@@ -160,12 +161,7 @@ function Index() {
             </p>
             <div className="flex flex-wrap items-center gap-3">
               <Button asChild size="lg" className="shadow-brand">
-                <a
-                  href={`${CONTACT}`}
-                  aria-label="Contact Gavin about this concept"
-                >
-                  Contact Gavin
-                </a>
+                <a href={BACK}>Back to portfolio</a>
               </Button>
               <Button asChild size="lg" variant="outline">
                 <a href="#platform">See how it works</a>
@@ -274,15 +270,15 @@ function Index() {
                   </div>
                   <ul className="divide-y divide-border font-mono text-caption">
                     <li className="flex items-center justify-between gap-3 px-3 py-2">
-                      <span className="truncate text-foreground">Laundry · Hampton CLE</span>
+                      <span className="truncate text-foreground">Laundry · Lakeshore CLE</span>
                       <span className="shrink-0 text-destructive">+41% comp set</span>
                     </li>
                     <li className="flex items-center justify-between gap-3 px-3 py-2">
-                      <span className="truncate text-foreground">Payroll · Marriott DTN</span>
+                      <span className="truncate text-foreground">Payroll · Foundry DTN</span>
                       <span className="shrink-0 text-brand-600">+6.2% MoM</span>
                     </li>
                     <li className="flex items-center justify-between gap-3 px-3 py-2">
-                      <span className="truncate text-foreground">Utility · Hilton CHS</span>
+                      <span className="truncate text-foreground">Utility · Harbor Row CHS</span>
                       <span className="shrink-0 text-destructive">spike $14.2k</span>
                     </li>
                   </ul>
@@ -301,9 +297,9 @@ function Index() {
             {(
               [
                 ["P&L", "monthly statements"],
-                ["PAYROLL", "ADP · Paychex · Paylocity"],
+                ["PAYROLL", "payroll provider exports"],
                 ["UTILITIES", "electric · gas · water"],
-                ["PMS", "Oracle · Mews · Cloudbeds"],
+                ["PMS", "property system ledgers"],
                 ["STR", "comp set · market"],
                 ["GL", "GL · AP · invoices"],
               ] as const
@@ -366,7 +362,7 @@ function Index() {
           <Card className="bg-card text-card-foreground">
             <CardHeader>
               <CardTitle className="font-display text-h3 tracking-tight">
-                Continuous benchmarking · Hampton Inn · Cleveland
+                Continuous benchmarking · Lakeshore Suites · Cleveland
               </CardTitle>
               <CardDescription>
                 Every hotel measured against portfolio, brand, class, and market — every month,
@@ -516,7 +512,7 @@ function Index() {
                   [
                     {
                       action: "Renegotiate laundry contract",
-                      property: "Hampton · Cleveland",
+                      property: "Lakeshore · Cleveland",
                       savings: "$284k/yr",
                       cost: "$0",
                       payback: "60 days",
@@ -524,7 +520,7 @@ function Index() {
                     },
                     {
                       action: "Reduce Sunday FTE by 1.5",
-                      property: "Marriott · DTN",
+                      property: "Foundry · DTN",
                       savings: "$118k/yr",
                       cost: "$0",
                       payback: "In-quarter",
@@ -532,7 +528,7 @@ function Index() {
                     },
                     {
                       action: "Shift OTA mix, +14% direct",
-                      property: "Hilton · Charleston",
+                      property: "Harbor Row · Charleston",
                       savings: "$209k/yr",
                       cost: "$18k mktg",
                       payback: "4 mo",
@@ -668,11 +664,7 @@ function Index() {
                 Powered by a vector store, RAG over your portfolio&apos;s own numbers, and a
                 continuously trained agent framework. Sharper with every property added.
               </p>
-              <Button asChild variant="outline" className="self-start">
-                <a href={`${CONTACT}`}>
-                  Request a copilot demo
-                </a>
-              </Button>
+              <p className="font-mono text-caption text-muted-foreground">Illustrative mockup. There is no working copilot.</p>
             </div>
 
             <div className="space-y-5">
@@ -681,19 +673,19 @@ function Index() {
                   {
                     ask: "Why did payroll jump in May?",
                     answer:
-                      "Two drivers. Marriott DTN added a temporary FTE during conference week (+$8.4k). Hilton CHS extended housekeeping to cover a 14-point occupancy lift (+$5.1k, recouped by revenue). Noise in accounts elsewhere — within ±1%.",
-                    next: "Repeat April staffing plan at Marriott DTN in Q4.",
+                      "Two drivers. Foundry DTN added a temporary FTE during conference week (+$8.4k). Harbor Row CHS extended housekeeping to cover a 14-point occupancy lift (+$5.1k, recouped by revenue). Noise in accounts elsewhere — within ±1%.",
+                    next: "Repeat April staffing plan at Foundry DTN in Q4.",
                   },
                   {
                     ask: "Which GM should be replaced?",
                     answer:
                       "Two GMs are under-performing portfolio GOPPAR by more than 2σ across 4 of the last 5 months, with comp-set drift widening in both markets. Neither gap is explained by seasonality or renovation disruption.",
-                    next: "Open a performance review at Hampton CLE and Hilton CHS.",
+                    next: "Open a performance review at Lakeshore CLE and Harbor Row CHS.",
                   },
                   {
                     ask: "What should I do next month?",
                     answer:
-                      "Three actions have the strongest payback this quarter: renegotiate the Hampton CLE laundry contract (60-day payback, $284k/yr), reduce Sunday FTE by 1.5 at Marriott DTN (in-quarter, $118k/yr), and shift OTA mix at Hilton CHS (4 mo, $209k/yr).",
+                      "Three actions have the strongest payback this quarter: renegotiate the Lakeshore CLE laundry contract (60-day payback, $284k/yr), reduce Sunday FTE by 1.5 at Foundry DTN (in-quarter, $118k/yr), and shift OTA mix at Harbor Row CHS (4 mo, $209k/yr).",
                     next: "Open all three on the actions board.",
                   },
                 ] as const
@@ -738,28 +730,28 @@ function Index() {
               [
                 {
                   id: "data",
-                  q: "What data does Tallytower ingest?",
-                  a: "Monthly P&L statements, payroll exports (ADP, Paychex, Paylocity), utility invoices, PMS ledgers (Oracle, Mews, Cloudbeds), STR reports, GL and AP. New sources ship on request — no re-keying.",
+                  q: "What data would a tool like this ingest?",
+                  a: "Monthly P&L statements, payroll exports, utility invoices, PMS ledgers, STR reports, GL and AP. New sources ship on request — no re-keying.",
                 },
                 {
                   id: "horizon",
-                  q: "What does the forecast cover?",
+                  q: "What would the forecast cover?",
                   a: "NOI, RevPAR, ADR, occupancy, and cash flow projected three to twelve months out across every property. Each forecast carries a confidence interval so you can read the noise.",
                 },
                 {
                   id: "integrations",
-                  q: "How does Tallytower benchmark?",
+                  q: "How would a tool like this benchmark?",
                   a: "Every hotel is measured against four layers — portfolio, brand, class, and market — continuously, with deviation surfaced before it shows up in margin erosion.",
                 },
                 {
                   id: "security",
                   q: "Where does the data live?",
-                  a: "Tenant-isolated, encrypted in transit and at rest, with full audit trails. Lender-grade attestation is standard, not an upgrade.",
+                  a: "Nowhere. This is a concept with no accounts, no backend, and no real data. Everything on the page is a fictional mockup.",
                 },
                 {
                   id: "rollout",
                   q: "How long does onboarding take?",
-                  a: "Most portfolios are live in under four weeks. We start with one property, get the integration right, and roll portfolio-wide.",
+                  a: "There is no onboarding because there is no product. This page explores how such a tool might be designed.",
                 },
               ] as const
             ).map((row) => (
@@ -790,14 +782,15 @@ function Index() {
         <div className="container-page relative grid gap-8 py-section-lg lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] lg:items-center lg:gap-16">
           <div>
             <p className="font-mono text-caption uppercase tracking-[0.08em] text-brand-300">
-              Owners don&apos;t run hotels. We run the numbers behind them.
+              Exploratory concept only
             </p>
             <h2 className="mt-4 text-balance font-display text-display font-bold tracking-tight text-background">
-              Get Tallytower on your portfolio.
+              This is a concept, not a product.
             </h2>
             <p className="mt-5 max-w-xl text-body-lg text-background/80">
-              We onboard one property at a time, get the integration right, then roll
-              portfolio-wide. Usually under four weeks.
+              Tallytower is an exploratory design and product-thinking exercise. It is not a
+              real company or service. Nothing here is for sale, and there are no customers,
+              pricing, onboarding, or support.
             </p>
           </div>
           <div className="flex flex-col gap-3 lg:items-end">
@@ -806,14 +799,9 @@ function Index() {
               size="lg"
               className="bg-brand-500 text-primary-foreground shadow-brand hover:bg-brand-400"
             >
-              <a
-                href={`${CONTACT}`}
-                aria-label="Contact Gavin about this concept"
-              >
-                Contact Gavin
-              </a>
+              <a href={BACK}>Back to portfolio</a>
             </Button>
-            <p className="font-mono text-caption text-background/70">Concept project. All data is fictional.</p>
+            <p className="font-mono text-caption text-background/70">Not a real product or business. All names and data are fictional.</p>
           </div>
         </div>
       </section>

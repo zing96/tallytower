@@ -78,11 +78,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Tallytower — Owner-first hotel intelligence" },
+      { title: "Tallytower (exploratory concept, not a real product)" },
+      { name: "robots", content: "noindex, nofollow" },
       {
         name: "description",
         content:
-          "Tallytower turns hotel financials into owner cash flow: benchmarking, forecasting, and prescriptive actions.",
+          "An exploratory design concept for hotel owner analytics. Not a real product or business. All data is fictional.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -152,10 +153,10 @@ function SiteHeader() {
           ))}
         </nav>
         <a
-          href="https://gavinz.work/#contact"
+          href="https://gavinz.work/#work"
           className="inline-flex h-9 items-center rounded-md bg-primary px-4 font-display text-caption font-semibold text-primary-foreground transition-colors hover:bg-brand-500"
         >
-          Contact Gavin
+          Back to portfolio
         </a>
       </div>
     </header>
@@ -167,7 +168,7 @@ function SiteFooter() {
     <footer className="border-t border-border bg-background">
       <div className="container-page flex flex-wrap items-center justify-between gap-4 py-8">
         <p className="font-mono text-caption text-muted-foreground">
-          © {new Date().getFullYear()} Tallytower · Owner-first hotel intelligence
+          Exploratory concept. Not a real product, company, or service.
         </p>
         <a
           href="https://gavinz.work"

@@ -1,6 +1,6 @@
 # Tallytower
 
-A product concept for a hotel ownership intelligence platform. It explores how monthly statements, payroll, utilities, property management system data, and market benchmarks could become one decision surface for an owner, with every flagged issue paired with an action, savings, cost, and payback.
+Exploratory concept. Not a real product, company, or service, and not affiliated with any company. It is a design exercise for a hotel ownership intelligence platform. It explores how monthly statements, payroll, utilities, property management system data, and market benchmarks could become one decision surface for an owner, with every flagged issue paired with an action, savings, cost, and payback.
 
 Concept site: https://tallytower.gavinz.work
 
