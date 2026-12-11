@@ -28,7 +28,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const CONTACT = "mailto:tallytower@polsia.app";
+const CONTACT = "https://gavinz.work/#contact";
 
 function Sparkline({ points, className }: { points: readonly number[]; className?: string }) {
   const w = 120;
@@ -161,10 +161,10 @@ function Index() {
             <div className="flex flex-wrap items-center gap-3">
               <Button asChild size="lg" className="shadow-brand">
                 <a
-                  href={`${CONTACT}?subject=Tallytower%20access%20request`}
-                  aria-label="Request Tallytower access"
+                  href={`${CONTACT}`}
+                  aria-label="Contact Gavin about this concept"
                 >
-                  Request access
+                  Contact Gavin
                 </a>
               </Button>
               <Button asChild size="lg" variant="outline">
@@ -669,7 +669,7 @@ function Index() {
                 continuously trained agent framework. Sharper with every property added.
               </p>
               <Button asChild variant="outline" className="self-start">
-                <a href={`${CONTACT}?subject=Tallytower%20copilot%20demo`}>
+                <a href={`${CONTACT}`}>
                   Request a copilot demo
                 </a>
               </Button>
@@ -807,13 +807,13 @@ function Index() {
               className="bg-brand-500 text-primary-foreground shadow-brand hover:bg-brand-400"
             >
               <a
-                href={`${CONTACT}?subject=Tallytower%20access%20request`}
-                aria-label="Request Tallytower access"
+                href={`${CONTACT}`}
+                aria-label="Contact Gavin about this concept"
               >
-                Request access
+                Contact Gavin
               </a>
             </Button>
-            <p className="font-mono text-caption text-background/70">tallytower@polsia.app</p>
+            <p className="font-mono text-caption text-background/70">Concept project. All data is fictional.</p>
           </div>
         </div>
       </section>

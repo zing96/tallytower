@@ -11,6 +11,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { ConceptBanner } from "@/components/ConceptBanner";
 
 function NotFoundComponent() {
   return (
@@ -151,10 +152,10 @@ function SiteHeader() {
           ))}
         </nav>
         <a
-          href="mailto:tallytower@polsia.app?subject=Tallytower%20access%20request"
+          href="https://gavinz.work/#contact"
           className="inline-flex h-9 items-center rounded-md bg-primary px-4 font-display text-caption font-semibold text-primary-foreground transition-colors hover:bg-brand-500"
         >
-          Request access
+          Contact Gavin
         </a>
       </div>
     </header>
@@ -169,10 +170,10 @@ function SiteFooter() {
           © {new Date().getFullYear()} Tallytower · Owner-first hotel intelligence
         </p>
         <a
-          href="mailto:tallytower@polsia.app"
+          href="https://gavinz.work"
           className="font-mono text-caption text-brand-600 hover:underline"
         >
-          tallytower@polsia.app
+          gavinz.work
         </a>
       </div>
     </footer>
@@ -185,6 +186,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <div className="flex min-h-screen flex-col">
+        <ConceptBanner />
         <SiteHeader />
         <div className="flex-1">
           {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}

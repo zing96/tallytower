@@ -1,26 +1,28 @@
 # Tallytower
 
-Build this site
+A product concept for a hotel ownership intelligence platform. It explores how monthly statements, payroll, utilities, property management system data, and market benchmarks could become one decision surface for an owner, with every flagged issue paired with an action, savings, cost, and payback.
 
-This project was built with [Lovable](https://lovable.dev).
+Concept site: https://tallytower.gavinz.work
 
-**Live app**: https://tallytower.lovable.app
+## Important
 
-## Build with Lovable
+This is a concept page. There is no backend, no data ingestion, and no working forecast or copilot. Every figure, property, company detail, and sample answer on the site is fictional and illustrative.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/3a9bdeb3-847e-474b-b537-76dc7904a351).
+## What the concept explores
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+- A single ingestion layer across P&L, payroll, utilities, PMS, STR, and general ledger sources.
+- Benchmarking each property against portfolio, brand, class, and market.
+- Anomaly detection paired with a recommended action and payback.
+- Role-based views for owners, asset managers, regional GMs, investors, and lenders.
+- A natural-language copilot over portfolio data.
 
-## Development
+## Stack
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+TanStack Start, React 19, TypeScript, and Tailwind CSS.
+
+## Run locally
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+npm install
 npm run dev
 ```
