@@ -198,7 +198,7 @@ function Index() {
               <CardHeader className="border-b border-border bg-muted/40">
                 <div className="flex items-center justify-between">
                   <CardTitle className="font-display text-h4 tracking-tight">
-                    Portfolio · live
+                    Portfolio · sample
                   </CardTitle>
                   <Badge variant="secondary" className="font-mono text-caption">
                     14 props · 3 brands
